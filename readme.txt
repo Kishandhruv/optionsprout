@@ -1,4 +1,4 @@
-=== OptionSprout - Product Add-ons for WooCommerce ===
+=== OptionSprout - Product Add-ons for WooCommerce === temp
 Contributors: kishand01
 Tags: woocommerce, product add-ons, gift wrap, engraving, extra options
 Requires at least: 6.5
